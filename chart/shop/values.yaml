@@ -1,0 +1,10 @@
+replicas: 2
+
+image:
+  registry: docker.io/library   # customers with their own registry change this
+  name: nginx
+  tag: ""                       # empty = use appVersion from Chart.yaml
+  pullPolicy: IfNotPresent
+
+service:
+  port: 80

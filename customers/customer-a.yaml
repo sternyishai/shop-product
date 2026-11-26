@@ -1,0 +1,2 @@
+# Customer A: bigger site, wants 3 copies
+replicas: 3

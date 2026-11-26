@@ -1,0 +1,4 @@
+# Customer B: small site, keeps images in its own registry
+replicas: 1
+image:
+  registry: registry.customer-b.local/shop
