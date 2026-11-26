@@ -32,7 +32,7 @@ def check_deployments(apps, namespace):
         total = d.status.replicas or 0            # old + new Pods
         seen = d.status.observed_generation or 0  # last change the controller saw
 
-        if False:
+        if seen < d.metadata.generation or updated < want or total > updated:
             problems.append(f"deployment {name}: rollout not finished "
                             f"({updated}/{want} on the new version)")
         elif ready < want:
